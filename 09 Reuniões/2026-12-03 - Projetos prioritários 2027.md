@@ -21,7 +21,7 @@ tags:
 
 # Projetos prioritários 2027
 
-> Ata gerada automaticamente pelo Gemini; pode conter erros. A transcrição fica no Google Drive e não foi copiada para o cofre.
+> Ata gerada automaticamente pelo Gemini; pode conter erros. Transcrição: [[2026-12-03 - Projetos prioritários 2027 (transcrição)]].
 
 ## Resumo
 
