@@ -2,7 +2,7 @@
 tipo: normativo
 orgao: DPRJ
 assunto: Política de Governança, Gestão e Uso de Inteligência Artificial
-numero: 
+numero: 1415
 data_publicacao: 
 processo: E-20/001.006034/2025
 status: vigente
@@ -14,7 +14,7 @@ tags:
 
 # Resolução DPRJ - Política de Governança, Gestão e Uso de IA
 
-> Número e data de publicação ainda não preenchidos. Texto integral abaixo do resumo.
+> Resolução DPRJ nº 1415 (número informado pelo Icaro em 22/12/2026). Data de publicação ainda não preenchida. Texto integral abaixo do resumo, conferido com o texto recebido.
 
 ## Resumo
 - **O que institui:** a Política de Governança, Gestão e Uso de IA da Defensoria Pública do RJ (art. 1º). Vale para todos que desenvolvem, contratam, usam ou interagem com IA na DPRJ, incluindo terceirizados e fornecedores.
@@ -44,7 +44,13 @@ tags:
 - [ ] Manter o inventário centralizado de aplicações de IA (art. 12, II)
 - [ ] Apoiar a trilha de letramento em IA para novos agentes, em até 60 dias da admissão (art. 16)
 
+- [ ] Maria (risco, AIA, homologação, aviso de IA, contestação e portabilidade): ver [[Maria]] e [[Maria - atendimento automatizado]]
+- [ ] Prompts e regras do fluxo ficam como patrimônio da DPRJ, documentados e desacoplados do modelo (arts. 14 e 15)
+- [ ] Incidente com dado de assistido em IA: avisar o EPD na hora (art. 10)
+
 ## Relacionado
+- Resoluções citadas: [[Resolução DPRJ 1363-2025 - CGSI]], [[Resolução DPRJ 1264-2024 - CGTI]], [[Resolução DPGERJ 1142-2022 - Incidentes]] (ainda sem nota no cofre)
+- [[Maria]] (inventário de IA) e [[Maria - atendimento automatizado]]
 - [[Resolução DPRJ - Laboratório para Inovação e IA (2025)]]
 - [[Gestão da Inovação (WeGov)]]
 - [[IA no Setor Público]]
