@@ -17,7 +17,7 @@ Uma linha por exigência de [[Resolução DPRJ - Política de IA]]. Use em cada 
 Legenda: ✅ atendido · 🟡 parcial · ❌ falta · ❔ não verificado · ➖ não se aplica.
 **Só marquei o que li.** Maria: li o repositório `maria-langgraph-pp` (README, `docs/ia.md`, `docs/gravacao-da-conversa.md`) e o cadastro em `06 Inventário de IA`. Petição IA: só li as notas do cofre e o treinamento de 02/12; o código não estava acessível. Visor Maria: só tenho a memória do projeto; o repositório não estava acessível. Petições com templates: só a proposta de 22/12, sem código.
 
-| # | Exigência (artigo) | Maria | Petição IA | Visor Maria | Petições com templates |
+| # | Exigência (artigo da 1415) | Maria | Petição IA | Visor Maria | Petições com templates |
 |---|---|---|---|---|---|
 | 1 | Classificar o risco com a COILAB no início e reavaliar (art. 5º) | 🟡 inventário sugere nível II, com dúvida entre II e III; `nivel_risco` em branco | ❌ sem cadastro no inventário | ❌ sem cadastro | ❌ proposta prevê nível III provável; não registrado |
 | 2 | AIA, testes de viés e auditoria, se nível III (art. 6º, III) | ❌ `aia: pendente`; há medições de acerto da IA em `docs/ia.md`, não de viés | ❔ | ❔ | ❌ prevista na proposta |
