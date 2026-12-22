@@ -39,6 +39,7 @@ Legenda: ✅ atendido · 🟡 parcial · ❌ falta · ❔ não verificado · ➖
 | 18 | Letramento em até 60 dias para novos agentes (art. 16) | 🟡 trilha existe no cofre; controle de quem concluiu não encontrado | ❔ | ❔ | ❌ |
 
 ## O que falta primeiro (sugestão)
+0. Fechar a [[Alinhamentos de governança de IA (fase 0)|fase 0]] (decisões únicas) para os itens abaixo não se repetirem em cada projeto.
 1. Classificar o risco de Maria, Petição IA e Visor Maria e preencher as fichas do inventário (itens 1 e 16).
 2. Decidir com a EPD a retenção e a base legal da gravação de conversas (item 4).
 3. Aviso de IA e canal de contestação da Maria (itens 8 e 10).

@@ -26,6 +26,22 @@ tags:
 - Quem trouxe:
 - Cabe ao laboratório? Por quê:
 
+## Fase 0 - Alinhamentos antes de qualquer projeto
+> Decisões institucionais feitas uma vez (não por projeto). Sem elas, cada projeto reinventa o rito. Estado e dono de cada item: [[Alinhamentos de governança de IA (fase 0)]]. Se um item estiver aberto, o projeto cita qual regra provisória usou.
+
+| # | Alinhamento | Base | Pergunta a fechar |
+|---|---|---|---|
+| 0.1 | Quem classifica o risco e como | art. 5º, § 1º | Roteiro de perguntas e registro do nível |
+| 0.2 | Modelo de AIA | art. 6º, III | Modelo único e quando é exigido |
+| 0.3 | Rito de homologação no CGTI | arts. 11 e 19 | Entrada, prazo, pauta e ata |
+| 0.4 | Ambientes de IA institucionais aprovados | arts. 2º, III, e 8º | Lista oficial, com [[Modelo - Homologação de ambiente de IA]] |
+| 0.5 | Regra de dados: o que pode ir a qual IA | art. 8º | Tabela dado x ambiente |
+| 0.6 | Aviso de IA e canal de contestação | arts. 6º, I, e 17 | Texto padrão e onde fica no site |
+| 0.7 | Cláusulas padrão de contrato | art. 18 | Minuta única (LGPD, auditoria, portabilidade) |
+| 0.8 | Inventário e reavaliação periódica | arts. 5º, § 2º, e 12, II | Quem mantém e de quanto em quanto tempo |
+| 0.9 | Fluxo de incidente ao EPD | art. 10 | Contato, prazo e responsável |
+| 0.10 | Capacitação em 60 dias | art. 16 | Quem controla a conclusão |
+
 ## Etapas e portões
 
 | # | Etapa | Entradas | Saídas | Responsável | Portão (só segue se...) |
