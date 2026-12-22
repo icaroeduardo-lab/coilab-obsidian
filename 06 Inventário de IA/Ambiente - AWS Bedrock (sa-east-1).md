@@ -14,7 +14,7 @@ tags:
 
 # Ambiente - AWS Bedrock (sa-east-1)
 
-Exemplo de preenchimento do [[Modelo - Homologação de ambiente de IA]]. Rascunho de 2026-12-22: só o que consta no repositório da Maria (`docs/ia.md`, README). **Nada abaixo foi aprovado.** Usado hoje por [[Maria]].
+Exemplo de preenchimento do [[Modelo - Homologação de ambiente de IA]]. Avaliação do modelo: [[Avaliação - Qwen3 no Bedrock sa-east-1 (Maria)]]. Rascunho de 2026-12-22: só o que consta no repositório da Maria (`docs/ia.md`, README). **Nada abaixo foi aprovado.** Usado hoje por [[Maria]].
 
 ## 1. Ficha do serviço
 - Serviço, região e conta: Bedrock em `sa-east-1`; conta da DPRJ **a confirmar**.
